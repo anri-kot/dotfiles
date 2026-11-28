@@ -28,6 +28,10 @@ hl.config({
     },
 })
 
+-- Helper to spawn any application on a specific workspace
+local function spawn_on_workspace(app, workspace_num)
+    hl.dsp.exec_cmd(string.format("[workspace %d] %s", workspace_num, app))
+end
 -- LAUNCHER
 -- hl.window_rule({ match = { class = "^(Alacritty)$", title = "^(launch)$" }, float = true })
 -- hl.window_rule({ match = { class = "^(Alacritty)$", title = "^(launch)$" }, size = "600 400" })

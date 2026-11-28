@@ -7,6 +7,11 @@ hl.config({
     },
 })
 
+hl.window_rule({
+    match = { class = "org.qbittorrent.qBittorrent", title = "negative:qBittorrent.*" },
+    float = true,
+})
+
 -- Blur disabled by default
 local blurred_windows = ".*ghostty*"
 hl.window_rule({
@@ -34,7 +39,7 @@ hl.window_rule({
 hl.window_rule({
     name  = "discord-special",
     match = { class = "discord" },
-    workspace = "silent special:" .. s_1,
+    workspace = "special:" .. s_1 .. " silent",
 })
 hl.window_rule({
     name  = "term-special",

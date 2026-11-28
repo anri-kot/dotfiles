@@ -73,7 +73,8 @@ hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:" .
 --       Screenshot
 
 -- Full
-hl.bind("Print", hl.dsp.exec_cmd("grim ~/Pictures/screenshot-$(date +'%Y-%m-%d-%H%M%S').png"), { description = "Screenshot full" })
+hl.bind("Print", hl.dsp.exec_cmd("grim - | wl-copy"), { description = "Screenshot full" })
+hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd("grim ~/Pictures/screenshot-$(date +'%Y-%m-%d-%H%M%S').png"), { description = "Save Screenshot full" })
 -- Area selection
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd("grim -g \"$(slurp)\" ~/Pictures/screenshot-$(date +'%Y-%m-%d-%H%M%S').png"), { description = "Screenshot area" })
 -- Area screenshot + editor
